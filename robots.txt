@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/dlpsgame-adventure-yt6q/sitemap.xml
